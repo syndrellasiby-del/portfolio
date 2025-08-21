@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Syndrella Siby - Data Analyst Portfolio</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+</head>
+<body class="bg-gray-100 font-sans">
+  <!-- Header -->
+  <header class="bg-blue-900 text-white text-center p-6 shadow-lg">
+    <h1 class="text-3xl font-bold">Syndrella Siby</h1>
+    <p class="text-lg">Data Analyst | Business Analytics | AI & Automation Specialist</p>
+    <p class="mt-2">📍 India (Willing to Relocate to Dubai) | 📧 syndrellasiby@gmail.com | 📞 +91 9496835894</p>
+    <p>LinkedIn: <a href="https://linkedin.com/in/syndrella" class="underline">linkedin.com/in/syndrella</a></p>
+  </header>
+
+  <!-- Summary -->
+  <section class="max-w-5xl mx-auto p-6">
+    <h2 class="text-2xl font-semibold text-blue-700 mb-3">Professional Summary</h2>
+    <p class="text-gray-700 leading-relaxed">
+      Data Analyst and Assistant Manager with 5+ years of experience in business analysis, healthcare and marketing analytics,
+      and automation solutions. Skilled in Python, SQL, Power BI, and Generative AI applications. Strong knowledge of HEDIS measures,
+      cloud migration (GCP), and client-facing roles with consistent SLA rating of 4.00. Proven record of leading teams, delivering automation projects,
+      and achieving high client satisfaction.
+    </p>
+  </section>
+
+  <!-- Key Skills -->
+  <section class="bg-white shadow-md rounded-lg max-w-5xl mx-auto p-6 mt-6">
+    <h2 class="text-2xl font-semibold text-blue-700 mb-6">Key Skills</h2>
+    <ul class="grid grid-cols-1 md:grid-cols-2 gap-3 text-gray-700">
+      <li>Data Analysis: SQL, Excel, Data Cleaning & Transformation</li>
+      <li>Visualization: Power BI, Tableau, Matplotlib</li>
+      <li>Programming: Python (Pandas, NumPy, Scikit-learn), Automation</li>
+      <li>AI/ML: Prompt Engineering, Generative AI for Data Analysis</li>
+      <li>Cloud: Google Cloud Platform (GCP) Migration & Deployment</li>
+      <li>Healthcare Analytics: HEDIS measures, EMR data extraction, compliance reporting</li>
+      <li>Business Analysis: Requirement Gathering, Client Communication, Project QA</li>
+      <li>Team Leadership: Managing cross-functional teams, stakeholder management</li>
+    </ul>
+  </section>
+
+  <!-- Key Metrics Dashboard -->
+  <section class="bg-white shadow-md rounded-lg max-w-5xl mx-auto p-6 mt-6">
+    <h2 class="text-2xl font-semibold text-blue-700 mb-6">Key Metrics</h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <canvas id="slaChart"></canvas>
+      <canvas id="projectChart"></canvas>
+      <canvas id="hedisChart"></canvas>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section class="max-w-5xl mx-auto p-6 mt-6">
+    <h2 class="text-2xl font-semibold text-blue-700 mb-4">Highlighted Projects</h2>
+    <ul class="list-disc pl-6 text-gray-700 space-y-2">
+      <li><strong>NQM Initiatives Reporting:</strong> Built SQL-based business reports to measure healthcare outreach against HEDIS measures; optimized queries and automated reporting in Python.</li>
+      <li><strong>Data AI-Abstraction Tool POC:</strong> Developed Generative AI solution to extract patient EMRs using GCP Document AI, C# frontend, and Python automation.</li>
+      <li><strong>OCR Healthcare Project:</strong> Built automated pipelines to review and structure healthcare datasets for downstream analysis.</li>
+      <li><strong>Generative AI for Data Analysis:</strong> Created AI-powered solution enabling automated data review, extraction, and reporting.</li>
+      <li><strong>Cloud Migration:</strong> Led initiatives to migrate analytics processes from on-premise to Google Cloud Platform (GCP).</li>
+    </ul>
+  </section>
+
+  <!-- Experience -->
+  <section class="max-w-5xl mx-auto p-6 mt-6">
+    <h2 class="text-2xl font-semibold text-blue-700 mb-4">Professional Experience</h2>
+    <div class="space-y-4">
+      <div>
+        <h3 class="font-bold">EXL Service – India</h3>
+        <p class="italic">Senior Business Analyst & Assistant Manager (May 2021 – Present)</p>
+        <ul class="list-disc pl-6 text-gray-700">
+          <li>Led OCR healthcare project; built QA and data pipelines with Python for downstream Data Scientists.</li>
+          <li>Implemented automation solutions, reducing manual efforts and enhancing efficiency.</li>
+          <li>Developed dashboards and reports for client decision-making using Power BI and Excel.</li>
+          <li>Worked with clients to scope business needs and deliver automation/AI solutions.</li>
+          <li>Migrated analytical workflows and datasets to Google Cloud Platform (GCP).</li>
+          <li>Built Generative AI-based data analysis tool for healthcare data review and reporting.</li>
+          <li>Maintained SLA rating of 4.00, ensuring excellent service delivery and client satisfaction.</li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="italic">Business Analyst (Jun 2020 – May 2021)</p>
+        <ul class="list-disc pl-6 text-gray-700">
+          <li>Analyzed datasets in marketing and healthcare domains; supported OCR tool optimization.</li>
+          <li>Ensured compliance and accuracy of healthcare data analysis using HEDIS measures.</li>
+          <li>Prepared reports and dashboards using Excel and Python visualizations.</li>
+          <li>Collaborated with cross-functional teams, achieving high-quality deliverables with strong client ratings.</li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="font-bold">Livewire – India</h3>
+        <p class="italic">Data Analyst & AI Trainer (2019 – 2020)</p>
+        <ul class="list-disc pl-6 text-gray-700">
+          <li>Delivered training sessions in AI, Python, Django, IoT (Arduino, NodeMCU), and MySQL.</li>
+          <li>Guided students in projects on image recognition, NLP, and computer vision.</li>
+          <li>Conducted workshops on machine learning algorithms and data science tools.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education & Certifications -->
+  <section class="bg-white shadow-md rounded-lg max-w-5xl mx-auto p-6 mt-6">
+    <h2 class="text-2xl font-semibold text-blue-700 mb-4">Education & Certifications</h2>
+    <ul class="list-disc pl-6 text-gray-700 space-y-2">
+      <li><strong>B.Tech in Electronics and Communication Engineering</strong> – Illahia College of Engineering and Technology | CGPA: 6.5</li>
+      <li>Higher Secondary Education (Bio-Maths) – Holy Cross HSS Cherpunkal | 80%</li>
+      <li>CBSE 10th – St. Mary’s English Medium School | CGPA: 9.6</li>
+      <li><strong>Google Cloud Certified:</strong> Professional Data Engineer – 2025</li>
+    </ul>
+  </section>
+
+  <!-- Contact -->
+  <footer class="bg-blue-900 text-white text-center p-6 mt-6">
+    <p>📧 <a href="mailto:syndrellasiby@gmail.com" class="underline">syndrellasiby@gmail.com</a> | 📞 +91 9496835894</p>
+    <p class="mt-2">LinkedIn: <a href="https://linkedin.com/in/syndrella" class="underline">linkedin.com/in/syndrella</a></p>
+    <p class="mt-4">© 2025 Syndrella Siby - Data Analyst Portfolio</p>
+  </footer>
+
+  <script>
+    // SLA Chart
+    new Chart(document.getElementById('slaChart'), {
+      type: 'doughnut',
+      data: {
+        labels: ['SLA Rating', 'Remaining'],
+        datasets: [{
+          data: [4.0, 1.0],
+          backgroundColor: ['#2563eb', '#e5e7eb'],
+          borderWidth: 1
+        }]
+      },
+      options: {plugins: {legend: {display: false}}, cutout: '70%'}
+    });
+
+    // Projects Completed Chart
+    new Chart(document.getElementById('projectChart'), {
+      type: 'bar',
+      data: {
+        labels: ['OCR Project', 'Gen AI Tool', 'Cloud Migration', 'NQM Reporting'],
+        datasets: [{
+          label: 'Impact Score',
+          data: [85, 90, 80, 75],
+          backgroundColor: '#2563eb'
+        }]
+      },
+      options: {scales: {y: {beginAtZero: true, max: 100}}}
+    });
+
+    // HEDIS Chart
+    new Chart(document.getElementById('hedisChart'), {
+      type: 'pie',
+      data: {
+        labels: ['HEDIS Compliance Achieved', 'Remaining'],
+        datasets: [{
+          data: [92, 8],
+          backgroundColor: ['#16a34a', '#e5e7eb']
+        }]
+      },
+      options: {plugins: {legend: {position: 'bottom'}}}
+    });
+  </script>
+</body>
+</html>
